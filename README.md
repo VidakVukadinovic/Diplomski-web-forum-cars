@@ -2,6 +2,15 @@
 
 A forum for car enthusiasts to post, discuss and search cars, built as my bachelor's diploma thesis at the Faculty of Organizational Sciences, University of Belgrade.
 
+## The product view
+
+| | |
+|---|---|
+| **User** | Car owners and enthusiasts looking for practical answers and other people's experience |
+| **Problem** | That knowledge is scattered across social media groups and old threads that are hard to search |
+| **Bet** | A focused community, plus fast search and an AI assistant, gets people to an answer faster than scrolling |
+| **What I'd measure next** | Share of searches that end in a click, time to first useful answer, how often the AI assistant is used and whether it gets a follow-up question |
+
 ## Features
 
 - **Accounts:** registration, login, Google sign-in (OAuth 2.0) and password reset by email.
